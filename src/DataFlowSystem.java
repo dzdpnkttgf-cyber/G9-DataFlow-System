@@ -20,7 +20,7 @@ import java.util.Set;
 import java.util.TreeSet;
 
 /**
- * 【數據通】多維度數據分類與統計分析系統 (G9 期末作品整合版)
+ * 【數據通】多維度數據分類與統計分析系統 (G9 期末作品)
  *
  * <p>組員名單：
  * <ul>
@@ -196,7 +196,7 @@ public class DataFlowSystem {
         System.out.println("  3. 多維度條件篩選 (類別 / 金額區間 / 關鍵字 → 推入 Stack)");
         System.out.println("  4. 返回上一步篩選結果 (Stack Undo)");
         System.out.println("  5. 重做下一步篩選結果 (Stack Redo)");
-        System.out.println("  6. 新增批次分析指令至佇列 (Queue 排程)");
+        System.out.println("  6. 新增批次分析的指令至佇列 (Queue 排程)");
         System.out.println("  7. 執行所有批次分析任務 (Queue FIFO)");
         System.out.println("  8. 檢視當前資料明細清單");
         System.out.println("  9. 匯出目前分類統計報表 (UTF-8 CSV)");
