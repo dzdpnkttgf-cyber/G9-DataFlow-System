@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="G9_DataFlow_Project" default="default" basedir=".">
+    <description>Builds, tests, and runs the project G9_DataFlow_Project.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
